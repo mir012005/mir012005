@@ -1,12 +1,12 @@
 <div align="center">
 
-# ◈ It's Idris ! ◈
+# ◈ It's Rayane ! ◈
 ### `Applied Mathematics & Data Science @ École des Ponts - Institut Polytechnique de Paris`
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=7C85F7&center=true&vCenter=true&width=650&lines=Data+Science+%26+Applied+Mathematics;Stochastic+Processes+%C2%B7+Machine+Learning;Building+at+the+intersection+of+math+%26+code)](https://git.io/typing-svg)
 
 <p align="center">
-  <a href="https://linkedin.com/in/Idris-Mjidi"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/idris-rayane-mjidi-17m01i2005r/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://github.com/mir012005"><img src="https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="mailto:idris-rayane.mjidi@eleves.enpc.fr"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
@@ -24,7 +24,7 @@
         <li><b>Current:</b> Engineering student at École des Ponts (Paris)</li>
         <li><b>Exchange:</b> ATHENS Program @ <b>TU Munich</b> (Nov 2025)</li>
         <li><b>Focus:</b> Monte Carlo Methods, SDEs, and Deep Learning</li>
-        <li><b>Open to:</b> 6-month internship from <b>July 2026</b></li>
+        <li><b>Open to:</b> 6-month internship from <b>December 2026</b></li>
       </ul>
     </td>
     <td width="50%" valign="top">
@@ -41,9 +41,9 @@
 | Category | Tools & Frameworks |
 | :--- | :--- |
 | **Languages** | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) ![Julia](https://img.shields.io/badge/-Julia-9558B2?style=flat-square&logo=julia&logoColor=white) ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) |
-| **Applied Math** | `Stochastic Processes` `Monte Carlo` `Convex Optimization` `Probability Theory` `Game Theory` |
-| **AI & Science** | ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![JAX](https://img.shields.io/badge/-JAX-A8B9CC?style=flat-square&logo=google&logoColor=black) ![Scikit--learn](https://img.shields.io/badge/-Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![XGBoost](https://img.shields.io/badge/-XGBoost-189fdd?style=flat-square) ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white) |
-| **DevOps** | ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white) |
+| **Applied Math** | `Stochastic Calculus` `Monte Carlo` `Convex Optimization` `Itô Calculus` `Statistical Inference` |
+| **AI & Science** | ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![JAX](https://img.shields.io/badge/-JAX-A8B9CC?style=flat-square&logo=google&logoColor=black) ![Scikit--learn](https://img.shields.io/badge/-Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white) |
+| **DevOps** | ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white) |
 
 ---
 
@@ -88,10 +88,11 @@
 
 ---
 
-> **Availability:** Seeking a 6-month Data Science or ML internship starting **July 2026** — Paris, and open to relocation.
+> **Availability:** Seeking Quant Research or ML Engineering internships starting **December 2026** in Paris, London, or NYC.
 
-*"The most important questions of life are, for the most part, really only problems of probability."*
-— **Pierre-Simon Laplace**
+*"It is through science that we prove, but through intuition that we discover."*
+
+— **Henri Poincaré**
 
 ---
 
